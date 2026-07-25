@@ -88,7 +88,7 @@ const MovieList = () => {
                   <span className="text-gray-400">{movie.year}</span>
                   <div className="flex gap-2">
                     {movie.genre.slice(0, 2).map((g) => (
-                      <span key={g} className="text-xs px-2 py-1 bg-zinc-800 rounded-full text-zinc-300">
+                      <span key={g} className="text-xs px-2 py-1 bg-zinc-800 rounded-lg text-zinc-300">
                         {g}
                       </span>
                     ))}

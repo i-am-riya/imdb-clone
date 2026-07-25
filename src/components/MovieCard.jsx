@@ -30,7 +30,7 @@ const MovieCard = ({ title, rating, image, year, genre }) => {
         {genre && (
           <div className="flex flex-wrap gap-2">
             {genre.slice(0, 2).map((g) => (
-              <span key={g} className="text-xs px-2 py-1 bg-zinc-800 rounded-full text-zinc-300">
+              <span key={g} className="text-xs px-2 py-1 bg-zinc-800 rounded-lg text-zinc-300">
                 {g}
               </span>
             ))}

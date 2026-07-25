@@ -51,13 +51,13 @@ const Hero = () => {
       <div className="relative container mx-auto px-4 h-full flex items-center">
         <div className="max-w-2xl">
           <div className="flex items-center gap-4 mb-4">
-            <div className="flex items-center gap-2 bg-black/50 backdrop-blur-md px-3 py-1.5 rounded-full">
+            <div className="flex items-center gap-2 bg-black/50 backdrop-blur-md px-3 py-1.5 rounded-lg">
               <Star className="w-5 h-5 text-yellow-500 fill-current" />
               <span className="text-yellow-500 font-semibold">
                 {movie.rating} Rating
               </span>
             </div>
-            <div className="flex items-center gap-2 bg-black/50 backdrop-blur-md px-3 py-1.5 rounded-full">
+            <div className="flex items-center gap-2 bg-black/50 backdrop-blur-md px-3 py-1.5 rounded-lg">
               <Calendar className="w-5 h-5 text-zinc-400" />
               <span className="text-zinc-300">{movie.releaseDate}</span>
             </div>
@@ -90,7 +90,7 @@ const Hero = () => {
             <button
               key={index}
               onClick={() => setCurrentMovie(index)}
-              className={`h-1.5 rounded-full transition-all duration-300 ${
+              className={`h-1.5 rounded-lg transition-all duration-300 ${
                 currentMovie === index
                   ? "bg-yellow-500 w-8"
                   : "bg-zinc-600 w-4 hover:bg-zinc-500"

@@ -204,17 +204,17 @@ import {
   
               <div className="md:col-span-2">
                 <div className="flex flex-wrap items-center gap-4 mb-4">
-                  <div className="flex items-center gap-2 bg-black/50 backdrop-blur-md px-3 py-1.5 rounded-full">
+                  <div className="flex items-center gap-2 bg-black/50 backdrop-blur-md px-3 py-1.5 rounded-lg">
                     <Star className="w-5 h-5 text-yellow-500 fill-current" />
                     <span className="text-yellow-500 font-semibold">
                       {movie.rating} Rating
                     </span>
                   </div>
-                  <div className="flex items-center gap-2 bg-black/50 backdrop-blur-md px-3 py-1.5 rounded-full">
+                  <div className="flex items-center gap-2 bg-black/50 backdrop-blur-md px-3 py-1.5 rounded-lg">
                     <Clock className="w-5 h-5 text-gray-400" />
                     <span className="text-gray-300">{movie.duration}</span>
                   </div>
-                  <div className="flex items-center gap-2 bg-black/50 backdrop-blur-md px-3 py-1.5 rounded-full">
+                  <div className="flex items-center gap-2 bg-black/50 backdrop-blur-md px-3 py-1.5 rounded-lg">
                     <Calendar className="w-5 h-5 text-gray-400" />
                     <span className="text-gray-300">{movie.releaseDate}</span>
                   </div>
@@ -228,7 +228,7 @@ import {
                   {movie.genre.map((g) => (
                     <span
                       key={g}
-                      className="px-3 py-1 bg-gray-800/80 backdrop-blur-sm rounded-full text-sm"
+                      className="px-3 py-1 bg-gray-800/80 backdrop-blur-sm rounded-lg text-sm"
                     >
                       {g}
                     </span>

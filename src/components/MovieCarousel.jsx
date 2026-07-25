@@ -44,13 +44,13 @@ const MovieCarousel = ({ movies }) => {
         <>
           <button
             onClick={prevSlide}
-            className="absolute left-0 top-1/2 -translate-y-1/2 bg-black/50 p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity"
+            className="absolute left-0 top-1/2 -translate-y-1/2 bg-black/50 p-2 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity"
           >
             <ChevronLeft className="w-6 h-6" />
           </button>
           <button
             onClick={nextSlide}
-            className="absolute right-0 top-1/2 -translate-y-1/2 bg-black/50 p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity"
+            className="absolute right-0 top-1/2 -translate-y-1/2 bg-black/50 p-2 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity"
           >
             <ChevronRight className="w-6 h-6" />
           </button>

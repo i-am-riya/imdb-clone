@@ -73,7 +73,7 @@ const Toprated = () => {
                       <h2 className="text-xl font-semibold text-gray-900 dark:text-white">
                         {movie.title}
                       </h2>
-                      <div className="flex items-center gap-1 bg-gray-100 dark:bg-gray-700 px-2 py-1 rounded-full">
+                      <div className="flex items-center gap-1 bg-gray-100 dark:bg-gray-700 px-2 py-1 rounded-lg">
                         <Star className="w-4 h-4 text-yellow-500 fill-current" />
                         <span className="text-sm font-medium text-gray-900 dark:text-white">
                           {movie.rating}
