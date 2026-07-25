@@ -479,9 +479,7 @@
   .overflow-hidden {
     overflow: hidden;
   }
-  .rounded-full {
-    border-radius: calc(infinity * 1px);
-  }
+  
   .rounded-lg {
     border-radius: var(--radius-lg);
   }
